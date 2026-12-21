@@ -1,0 +1,7 @@
+﻿Fieldwave v0.2.0
+
+Changelog
+-removed telemetry for Yeasu
+
+Update notes
+testing this field
